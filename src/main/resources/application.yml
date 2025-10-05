@@ -15,3 +15,14 @@ spring:
       hibernate:
         show_sql: true
         format_sql: true
+logging:
+  level:
+    root: info
+    org.springframework: warn
+    org.hibernate.SQL: debug
+    org.hibernate.type: trace
+  file:
+    name: logs/app.log
+  pattern:
+    file: "%d{yyyy-mm-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    console: "%d{yyyy-mm-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
